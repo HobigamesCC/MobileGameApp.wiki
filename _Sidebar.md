@@ -1,1 +1,1 @@
-[Hobigames](https://hobigamespro.com/) is a fresh take on the classic card game from the Indian Subcontinent. Play live with real players worldwide, anytime, anywhere, in a language of your choice.
+[Hobigames](https://hobigamespro.com/) It is your one-stop-shop for all your gaming app needs, including games like  and many more.
