@@ -1,1 +1,1 @@
-[Hobigames](https://hobigamespro.com/) It is your one-stop-shop for all your gaming app needs, including games like  and many more.
+[Hobigames](https://hobigamespro.com/) It is your one-stop-shop for all your gaming app needs, including games like Teen Patti, Dragon vs. Tiger, Rummy, Baccarat, Roulette, Poker, Blackjack, Andar Bahar, and many more.[Teen Patti, Dragon vs. Tiger, Rummy, Baccarat, Roulette, Poker, Blackjack, Andar Bahar](https://hobigamesgo.com/upload/package/apk/1001000/HobiGames.apk)
